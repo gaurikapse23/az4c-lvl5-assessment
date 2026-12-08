@@ -8,6 +8,13 @@ requires-python = ">=3.10"
 authors = [{ name = "Gauri Kapse" }]
 dependencies = []
 
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.8"]
+
+[project.urls]
+Repository = "https://github.com/gaurikapse23/az4c-lvl5-assessment"
+Issues = "https://github.com/gaurikapse23/az4c-lvl5-assessment/issues"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-ra --strict-markers"
@@ -19,3 +26,7 @@ line-length = 120
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B"]
 ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# Starter fixture generator is kept unmodified to preserve contract parity
+"data/generate.py" = ["B905"]

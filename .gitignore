@@ -1,29 +1,31 @@
-# Generated runtime store fixtures (must not be committed; CI verifies absence)
+# Generated store fixtures (rebuilt via `python data/generate.py`)
 data/orders.json
 data/policy.json
 
-# Python bytecode & caches
+# Bytecode & Python caches
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Tooling & test caches
 .pytest_cache/
 .ruff_cache/
-.mypy_cache/
-
-# Virtual environments & packaging
-.venv/
-venv/
-env/
-*.egg-info/
-dist/
-build/
-
-# Coverage & test artifacts
 .coverage
 htmlcov/
 
-# Environment & OS files
+# Virtual environments & secrets
+.venv/
+venv/
+env/
 .env
 .env.*
+
+# Editor & OS metadata
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
